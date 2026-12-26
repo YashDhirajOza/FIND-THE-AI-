@@ -1,3 +1,5 @@
+# Find the AI: AI-generated text detector
+
 <p align="center"><img src="docs/banner.svg" alt="Find the AI: every word leaves a fingerprint" width="100%"></p>
 
 **One of these was written in the style of a machine. Which one?**
@@ -62,4 +64,4 @@ Open <http://127.0.0.1:8000>. The page finds the engine and switches to it.
 
 `backend/engine.py` holds the scoring, `backend/server.py` the API, and `app.js` the page. [`AI_COUNCIL_DEBATE.md`](AI_COUNCIL_DEBATE.md) is the design debate, held between imaginary experts.
 
-MIT licensed. Made by [Yash Oza](https://github.com/YashDhirajOza).
+MIT licensed. Made by [Yash Oza](https://yash-oza.vercel.app). [Project page](https://yash-oza.vercel.app/projects/find-the-ai/).
