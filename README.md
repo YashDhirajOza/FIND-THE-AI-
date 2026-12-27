@@ -1,6 +1,6 @@
 # Find the AI: AI-generated text detector
 
-<p align="center"><img src="docs/banner.svg" alt="Find the AI: every word leaves a fingerprint" width="100%"></p>
+<p align="center"><img src="docs/demo.webp" alt="Text pasted into the scanner, then the five-node scan returning AI-Like at 88 percent" width="100%"></p>
 
 **One of these was written in the style of a machine. Which one?**
 
